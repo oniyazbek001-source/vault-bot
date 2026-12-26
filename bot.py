@@ -1,4 +1,4 @@
-TOKEN = "YOUR_BOT_TOKEN_HERE"
+TOKEN = 8304237367:AAF-Eq88xNu-t7M5NpJ4lu4owVSjUTT90IA
 
 bot = Bot(token=TOKEN) dp = Dispatcher()
 
